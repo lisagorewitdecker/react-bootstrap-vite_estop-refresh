@@ -32,7 +32,14 @@ export default function ContactForm() {
 
       if (data.success) {
         setStatus('success');
-        form.reset(); // Clear the form fields
+        const currentFormData = new FormData(form);
+        if (
+          ['name', 'email', 'phone', 'message'].every(
+            (field) => currentFormData.get(field) === formData.get(field)
+          )
+        ) {
+          form.reset();
+        }
       } else {
         setStatus('error');
         setErrorMessage(data.message || 'Something went wrong. Please try again.');
