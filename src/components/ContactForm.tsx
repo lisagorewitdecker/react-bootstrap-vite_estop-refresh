@@ -98,12 +98,12 @@ export default function ContactForm() {
         {status === 'submitting' ? 'Sending...' : 'Send Request'}
       </button>
 
-      {status === 'success' && (
-        <p style={{ color: 'green' }}>Request sent! We will get back to you soon.</p>
-      )}
+      <p role="status" style={{ color: 'green' }}>
+        {status === 'success' ? 'Request sent! We will get back to you soon.' : ''}
+      </p>
 
       {status === 'error' && (
-        <p style={{ color: 'red' }}>{errorMessage}</p>
+        <p role="alert" style={{ color: 'red' }}>{errorMessage}</p>
       )}
     </form>
   );
