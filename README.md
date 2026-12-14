@@ -100,5 +100,8 @@ export default defineConfig([
     },
   },
 ])
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/b87f3ff0-396a-4796-827a-8afb6d10af3b/deploy-status)](https://app.netlify.com/projects/estopreactrrefresh2026/deploys)
+
 ```
 
