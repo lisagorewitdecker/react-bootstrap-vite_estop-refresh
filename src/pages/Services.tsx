@@ -147,7 +147,7 @@ const Services: React.FC = () => {
                                         <li className="mb-3 small">
                                             <i className="bi bi-check-circle-fill text-danger me-2"></i> Freeway &amp; City Training
                                         </li>
-                                        <li className="bi mb-3 small">
+                                        <li className="mb-3 small">
                                             <i className="bi bi-check-circle-fill text-danger me-2"></i> One-on-One Instruction
                                         </li>
                                     </ul>

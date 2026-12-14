@@ -10,7 +10,7 @@ import ScrollToTop from "react-scroll-to-top";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 
-import "./index.css";
+import '../index.css';
 
 const MainLayout: React.FC = () => {
     return (

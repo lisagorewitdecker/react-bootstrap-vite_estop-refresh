@@ -18,15 +18,27 @@ export default function ContactForm() {
 
     const form = e.currentTarget;
     const formData = new FormData(form);
-    
-    // Replace with your actual Web3Forms Access Key
-    formData.append('access_key', 'YOUR_ACCESS_KEY_HERE');
+
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
+    if (!accessKey) {
+      setStatus('error');
+      setErrorMessage('The contact form is not configured. Please contact us by phone.');
+      return;
+    }
+
+    formData.append('access_key', accessKey);
 
     try {
       const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         body: formData,
       });
+
+      if (!response.ok) {
+        setStatus('error');
+        setErrorMessage(`Request failed (${response.status}). Please try again.`);
+        return;
+      }
 
       const data: Web3FormsResponse = await response.json();
 
@@ -44,7 +56,7 @@ export default function ContactForm() {
         setStatus('error');
         setErrorMessage(data.message || 'Something went wrong. Please try again.');
       }
-    } catch (error) {
+    } catch {
       setStatus('error');
       setErrorMessage('Network error. Please check your connection and try again.');
     }
