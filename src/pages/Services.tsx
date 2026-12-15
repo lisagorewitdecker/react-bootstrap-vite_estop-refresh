@@ -6,7 +6,7 @@ import {
     Row
 } from 'react-bootstrap';
 import {Link} from 'react-router-dom';
-import drivingLesson from '../assets/driving-lesson.jpg';
+import drivingLesson from '../assets/driving-lesson.webp';
 
 const Services: React.FC = () => {
     return (
@@ -103,42 +103,10 @@ const Services: React.FC = () => {
                         <Col md={4}>
                             <Card className="h-100 border-0 shadow-sm p-4 bg-light rounded-5">
                                 <Card.Body className="text-center d-flex flex-column h-100">
-                                    <h3 className="h6 text-uppercase fw-bold mb-4 text-muted small tracking-widest">Teenagers</h3>
+                                    <h3 className="h6 text-uppercase fw-bold mb-4 text-muted small tracking-widest">ADULTS</h3>
                                     <div className="mb-4">
                                         <span className="display-5 fw-bold">$150</span>
                                         <small className="d-block text-muted fst-italic">/ per hour</small>
-                                    </div>
-                                    <ul className="list-unstyled text-start mb-5 flex-grow-1 px-2">
-                                        <li className="mb-3 small">
-                                            <i className="bi bi-check-circle-fill text-danger me-2"></i> Certificate of Completion.
-                                        </li>
-                                        <li className="mb-3 small">
-                                            <i className="bi bi-check-circle-fill text-danger me-2"></i> DMV Test Preparation.
-                                        </li>
-                                        <li className="mb-3 small">
-                                            <i className="bi bi-check-circle-fill text-danger me-2"></i> Valet Pick-up &amp; Drop-off.
-                                        </li>
-                                    </ul>
-                                    <Link to="/schedule"
-                                          className="rounded-pill py-3 fw-bold text-uppercase mt-auto border-0 shadow-sm text-white btn btn-danger"
-                                          style={{backgroundColor: '#dc3445'}}>
-                                        BOOK TEENAGERS
-                                    </Link>
-                                </Card.Body>
-                            </Card>
-                        </Col>
-                        <Col md={4}>
-                            <Card className="h-100 border-0 shadow p-4 bg-dark text-white rounded-5 position-relative">
-                                <div className="position-absolute top-0 start-50 translate-middle">
-                                    <span className="badge rounded-pill bg-warning text-dark text-uppercase px-3 py-2 shadow-sm">
-                                        MOST POPULAR
-                                    </span>
-                                </div>
-                                <Card.Body className="text-center d-flex flex-column h-100 pt-4">
-                                    <h3 className="h6 text-uppercase fw-bold mb-4 text-warning small tracking-widest">Adults</h3>
-                                    <div className="mb-4">
-                                        <span className="display-5 fw-bold">$150</span>
-                                        <small className="d-block text-light opacity-75 fst-italic">/ per hour</small>
                                     </div>
                                     <ul className="list-unstyled text-start mb-5 flex-grow-1 px-2">
                                         <li className="mb-3 small">
@@ -151,10 +119,44 @@ const Services: React.FC = () => {
                                             <i className="bi bi-check-circle-fill text-danger me-2"></i> One-on-One Instruction
                                         </li>
                                     </ul>
+
+                                    <Link to="/schedule"
+                                          className="rounded-pill py-3 fw-bold text-uppercase mt-auto border-0 shadow-sm text-white btn btn-danger"
+                                          style={{backgroundColor: '#dc3445'}}>
+                                        BOOK ADULTS
+                                    </Link>
+                                </Card.Body>
+                            </Card>
+                        </Col>
+                        <Col md={4}>
+                            <Card className="h-100 border-0 shadow p-4 bg-dark text-white rounded-5 position-relative">
+                                <div className="position-absolute top-0 start-50 translate-middle">
+                                    <span className="badge rounded-pill bg-warning text-dark text-uppercase px-3 py-2 shadow-sm">
+                                        MOST POPULAR
+                                    </span>
+                                </div>
+                                <Card.Body className="text-center d-flex flex-column h-100 pt-4">
+                                    <h3 className="h6 text-uppercase fw-bold mb-4 text-warning small tracking-widest">TEENAGERS</h3>
+                                    <div className="mb-4">
+                                        <span className="display-5 fw-bold">$150</span>
+                                        <small className="d-block text-light opacity-75 fst-italic">/ per hour</small>
+                                    </div>
+                                    <ul className="list-unstyled text-start mb-5 flex-grow-1 px-2">
+                                        <li className="mb-3 small">
+                                            <i className="bi bi-check-circle-fill text-danger me-2"></i> Certificate of Completion.
+                                        </li>
+                                        <li className="mb-3 small">
+                                            <i className="bi bi-check-circle-fill text-danger me-2"></i> DMV Test Preparation.
+                                        </li>
+                                        <li className="mb-3 small">
+                                            <i className="bi bi-check-circle-fill text-danger me-2"></i> Valet Pick-up &amp; Drop-off.
+                                        </li>
+                                    </ul>
+
                                     <Link
                                         to="/schedule"
                                         className="rounded-pill py-3 fw-bold text-uppercase text-dark mt-auto shadow-sm btn btn-warning">
-                                        BOOK ADULTS
+                                        BOOK TEENAGERS
                                     </Link>
                                 </Card.Body>
                             </Card>

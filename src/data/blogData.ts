@@ -1,7 +1,7 @@
 // import BlogPost from '../types/blog';
-import blogTeen from '../assets/driving-lesson.jpg';
+import blogTeen from '../assets/driving-lesson.webp';
 import blogAdult from '../assets/tony-in-car.webp';
-import blogSenior from '../assets/driving-2.jpg';
+import blogSenior from '../assets/driving-2.webp';
 
 interface BlogPost {
     id: string;
