@@ -1,7 +1,7 @@
 import React from 'react';
 import {Col, Container, Row} from 'react-bootstrap';
 import {Link} from 'react-router-dom';
-import tonyInCar from '../assets/tony-in-car.jpg';
+import tonyInCar from '../assets/tony-in-car.webp';
 import GoogleReviewsAI from '../components/GoogleReviewsAI.tsx';
 
 const About: React.FC = () => {

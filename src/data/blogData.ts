@@ -1,6 +1,6 @@
 // import BlogPost from '../types/blog';
 import blogTeen from '../assets/driving-lesson.jpg';
-import blogAdult from '../assets/tony-in-car.jpg';
+import blogAdult from '../assets/tony-in-car.webp';
 import blogSenior from '../assets/driving-2.jpg';
 
 interface BlogPost {
