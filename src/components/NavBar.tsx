@@ -1,6 +1,8 @@
 import React, {FC, useState} from 'react';
 import {Navbar, Nav, Container} from 'react-bootstrap';
 import {Link, NavLink} from 'react-router-dom';
+import facebookIcon from '../assets/facebook-icon.webp';
+import yelpIcon from '../assets/yelp-icon.webp';
 
 const NavBar: FC = () => {
     const [expanded, setExpanded] = useState<boolean>(false);
@@ -25,6 +27,22 @@ const NavBar: FC = () => {
                     DRIVING SCHOOL
                 </span>
                 </Navbar.Brand>
+                <div className="d-flex align-items-center gap-2 me-auto">
+                    <a
+                        href="https://www.facebook.com/estopdrivingschool/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img src={facebookIcon} alt="eStop Driving School on Facebook" width={24} height={24}/>
+                    </a>
+                    <a
+                        href="https://www.yelp.com/biz/estop-driving-school-novato-2/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img src={yelpIcon} alt="eStop Driving School on Yelp" width={24} height={24}/>
+                    </a>
+                </div>
                 <Navbar.Toggle
                     aria-controls="basic-navbar-nav"
                     aria-expanded={expanded}
