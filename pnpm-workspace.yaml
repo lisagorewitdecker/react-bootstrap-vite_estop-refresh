@@ -13,5 +13,5 @@ minimumReleaseAgeExclude:
   - vite@8.4.4
 
 overrides:
-  minimatch: 11.0.8
+  minimatch: '>=11.0.10'
   source-map-js: ^1.2.2
