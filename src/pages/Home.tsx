@@ -7,7 +7,7 @@ import {
   Link
 } from 'react-router-dom';
 import heroDriver
-  from '../assets/hero-driver.jpg';
+  from '../assets/hero-driver.webp';
 
 const Home: React.FC = () => {
   return (
