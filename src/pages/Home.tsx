@@ -18,7 +18,7 @@ const Home: React.FC = () => {
       <div
         className="text-white text-center d-flex align-items-center justify-content-center"
         style={{
-          backgroundImage: `linear-gradient(rgba(5, 10, 44, 0.65), rgba(5, 10, 44, 0.65)), url("${heroDriver}")`,
+          backgroundImage: `linear-gradient(rgba(5, 10, 44, 0.4), rgba(5, 10, 44, 0.4)), url("${heroDriver}")`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           minHeight: '60vh',

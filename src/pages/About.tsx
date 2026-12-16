@@ -17,7 +17,7 @@ const About: React.FC = () => {
                     aria-label="Teshome (Tony) Kebere standing beside a stop sign"
                     className="position-absolute top-0 start-0 w-100 h-100"
                     style={{
-                        backgroundImage: `linear-gradient(rgba(5, 10, 44, 0.65), rgba(5, 10, 44, 0.65)), url("${tonyHero}")`,
+                        backgroundImage: `linear-gradient(rgba(5, 10, 44, 0.4), rgba(5, 10, 44, 0.4)), url("${tonyHero}")`,
                         backgroundSize: 'cover',
                         backgroundPosition: 'center',
                         pointerEvents: 'none'
