@@ -1,4 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+    --bs-font-sans-serif: "Overpass", sans-serif;
+    --bs-body-font-family: "Overpass", sans-serif;
+}
+
 /*.btn-estop {*/
 /*    background-color: #b22222; !* Example red from your branding *!*/
 /*    color: white;*/

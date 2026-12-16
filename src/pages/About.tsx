@@ -2,22 +2,43 @@ import React from 'react';
 import {Col, Container, Row} from 'react-bootstrap';
 import {Link} from 'react-router-dom';
 import tonyInCar from '../assets/tony-in-car.webp';
+import tonyHero from '../assets/tony.webp';
 import GoogleReviewsAI from '../components/GoogleReviewsAI.tsx';
 
 const About: React.FC = () => {
     return (
         <>
-            <div className="bg-light text-dark">
-                <Container className="py-5">
-                    <h1 className="display-4 fw-bold mb-3 text-uppercase">
-                        <span className="text-danger">ABOUT</span> ESTOP DRIVING SCHOOL
+            <div
+                className="text-white text-center d-flex align-items-center justify-content-center position-relative overflow-hidden"
+                style={{minHeight: '60vh', padding: '4rem 1rem'}}
+            >
+                <div
+                    role="img"
+                    aria-label="Teshome (Tony) Kebere standing beside a stop sign"
+                    className="position-absolute top-0 start-0 w-100 h-100"
+                    style={{
+                        backgroundImage: `linear-gradient(rgba(5, 10, 44, 0.3), rgba(5, 10, 44, 0.3)), url("${tonyHero}")`,
+                        backgroundSize: 'cover',
+                        backgroundPosition: 'center',
+                        pointerEvents: 'none'
+                    }}
+                />
+                <Container className="position-relative">
+                    <h1 className="display-4 fw-bold text-uppercase mb-3 tracking-wide">
+                        ABOUT ESTOP DRIVING SCHOOL
                     </h1>
-                    <p className="lead text-muted mb-0" style={{maxWidth: '750px'}}>
+                    <p className="lead fw-light text-uppercase mb-4 mx-auto" style={{maxWidth: '750px'}}>
                         eStop Driving School proudly provides expert behind-the-wheel lessons to the following North Bay locations:
                         Novato, Tiburon, Petaluma, San Rafael, Corte Madera, Sausalito, Sebastopol, Mill Valley, San Anselmo, Greenbrae, and Kentfield. If your
-                        location is not listed, please reach out to
-                        Teshome (Tony) directly via text or phone call.
+                        location is not listed, please reach out to Teshome (Tony) directly via text or phone call.
                     </p>
+                    <Link
+                        to="/schedule"
+                        className="fw-bold px-5 py-3 text-uppercase size-lg rounded-pill shadow btn btn-danger border-0"
+                        style={{backgroundColor: '#dc3445'}}
+                    >
+                        BOOK NOW!
+                    </Link>
                 </Container>
             </div>
             <div className="bg-white text-dark">

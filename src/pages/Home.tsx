@@ -8,6 +8,8 @@ import {
 } from 'react-router-dom';
 import heroDriver
   from '../assets/hero-driver.webp';
+import bestAward2024
+  from '../assets/2024-best-award.webp';
 
 const Home: React.FC = () => {
   return (
@@ -16,7 +18,7 @@ const Home: React.FC = () => {
       <div
         className="text-white text-center d-flex align-items-center justify-content-center"
         style={{
-          backgroundImage: `linear-gradient(rgba(5, 10, 44, 0.65), rgba(5, 10, 44, 0.65)), url("${heroDriver}")`,
+          backgroundImage: `linear-gradient(rgba(5, 10, 44, 0.3), rgba(5, 10, 44, 0.3)), url("${heroDriver}")`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           minHeight: '60vh',
@@ -56,107 +58,37 @@ const Home: React.FC = () => {
         className="py-5">
         <div
           className="py-4 text-dark text-center">
-          <p
-            className="lead fw-semibold mx-md-5 mb-4">
-            Welcome to
-            e-Stop
-            Driving
-            School! I am
-            Tony or T.K.
-            (Teshome
-            Kebere),
-            founder,
-            owner and
-            Lead Driving
-            Instructor
-            at e-Stop
-            Driving
-            School
-            (previously
-            known as Nile
-            Driving
-            School). I
-            have been
-            educating,
-            people of all
-            ages,
-            how to drive
-            safely, and
-            confidently
-            since 1983.
+          <p className="lead fw-semibold mx-md-5 mb-4">
+            Welcome to e-Stop Driving School! I am Tony or T.K. (Teshome Kebere), founder, owner and Lead Driving
+            Instructor at e-Stop Driving School (previously known as Nile Driving School). I have been educating,
+            people of all ages, how to drive safely, and confidently since 1983.
           </p>
 
-          <p
-            className="lead fw-semibold mx-md-5 mb-4">
-            Since 1983, I
-            have over 43
-            years of
-            experience
-            training and
-            teaching
-            adults,
-            teenagers and
-            seniors
-            behind-the-wheel
-            driving. All
-            while doing
-            what I love!
+          <p className="lead fw-semibold mx-md-5 mb-4">
+            Since 1983, I have over 43 years of experience training and teaching adults, teenagers and seniors
+            behind-the-wheel driving. All while doing what I love!
           </p>
 
-          <p
-            className="lead fw-semibold mx-md-5 mb-4">
-            I have
-            trained more
-            than 33,000
-            teenagers and
-            over 5,000
-            adults and
-            seniors
-            during my
-            almost
-            four-decade
-            career (of
-            course, they
-            are of legal
-            driving age
-            and status).
-            Basic
-            training and
-            services are
-            at a flat
-            hourly rate
-            of $150. If
-            you need any
-            additional
-            services,
-            please do not
-            hesitate to
-            contact me
-            for more
+          <p className="lead fw-semibold mx-md-5 mb-4">
+            I have trained more than 33,000 teenagers and over 5,000 adults and seniors during my almost four-decade
+            career (of course, they are of legal driving age and status). Basic training and services are at a flat
+            hourly rate of $150. If you need any additional services, please do not hesitate to contact me for more
             details.
           </p>
 
-          <p
-            className="lead fw-semibold mx-md-5 mb-4">
-            Every Day, I
-            Take Great
-            Pride In and
-            Receive So
-            Much Joy From
-            What I Do For
-            a Living, I
-            Love My Job!
+          <p className="lead fw-semibold mx-md-5 mb-4">
+            Every Day, I Take Great Pride In and Receive So Much Joy From What I Do For a Living, I Love My Job!
           </p>
 
-          <p
-            className="lead fw-semibold mx-md-5 fst-italic">
-            — Tony or
-            T.K. (Teshome
-            Kebere):
-            Licensed
-            Instructor
-            No. 2055001
+          <p className="lead fw-semibold mx-md-5 fst-italic">
+            — Tony or T.K. (Teshome Kebere): Licensed Instructor No. 2055001
           </p>
+          <img
+            src={bestAward2024}
+            alt="2024 Best Driving School award"
+            className="img-fluid mt-3"
+            style={{maxWidth: '150px'}}
+          />
         </div>
       </Container>
 
@@ -178,7 +110,7 @@ const Home: React.FC = () => {
                 className="text-danger">SIMPLE RATES</span>{' '}
               <span
                 style={{
-                  fontFamily: 'Overpass',
+                  fontFamily: '"Overpass", sans-serif',
                   color: '#222d3b'
                 }}>
                                 E-STOP DRIVING SCHOOL
