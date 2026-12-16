@@ -8,8 +8,8 @@ const DMVCourses: React.FC = () => {
                 {/* HEADER SECTION - Added text-center here */}
                 <div className="bg-light">
                     <Container className="py-5">
-                        <h1 className="display-4 fw-bold mb-3 text-uppercase">
-                            <span className="text-dark">DMV APPROVED COURSES</span> <span className="text-danger">ESTOP DRIVING SCHOOL</span>
+                        <h1 className="display-4 fw-bold mb-3 text-uppercase page-headline">
+                            <span>DMV APPROVED COURSES</span> <span className="text-danger">ESTOP DRIVING SCHOOL</span>
                         </h1>
                     </Container>
                 </div>
