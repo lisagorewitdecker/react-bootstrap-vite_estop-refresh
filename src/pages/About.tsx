@@ -27,7 +27,7 @@ const About: React.FC = () => {
                     <h1 className="display-4 fw-bold text-uppercase mb-3 tracking-wide">
                         ABOUT ESTOP DRIVING SCHOOL
                     </h1>
-                    <p className="lead fw-light mb-4 mx-auto" style={{maxWidth: '750px'}}>
+                    <p className="lead fw-light text-uppercase mb-4 mx-auto" style={{maxWidth: '750px'}}>
                         eStop Driving School proudly provides expert behind-the-wheel lessons to the following North Bay locations:
                         Novato, Tiburon, Petaluma, San Rafael, Corte Madera, Sausalito, Sebastopol, Mill Valley, San Anselmo, Greenbrae, and Kentfield. If your
                         location is not listed, please reach out to Teshome (Tony) directly via text or phone call.
