@@ -2,6 +2,7 @@ import React from 'react';
 import {Col, Container, Row} from 'react-bootstrap';
 import {Link} from 'react-router-dom';
 import tonyInCar from '../assets/tony-in-car.webp';
+import tonyPortrait from '../assets/tony.webp';
 import GoogleReviewsAI from '../components/GoogleReviewsAI.tsx';
 
 const About: React.FC = () => {
@@ -9,15 +10,27 @@ const About: React.FC = () => {
         <>
             <div className="bg-light text-dark">
                 <Container className="py-5">
-                    <h1 className="display-4 fw-bold mb-3 text-uppercase">
-                        <span className="text-danger">ABOUT</span> ESTOP DRIVING SCHOOL
-                    </h1>
-                    <p className="lead text-muted mb-0" style={{maxWidth: '750px'}}>
-                        eStop Driving School proudly provides expert behind-the-wheel lessons to the following North Bay locations:
-                        Novato, Tiburon, Petaluma, San Rafael, Corte Madera, Sausalito, Sebastopol, Mill Valley, San Anselmo, Greenbrae, and Kentfield. If your
-                        location is not listed, please reach out to
-                        Teshome (Tony) directly via text or phone call.
-                    </p>
+                    <Row className="gx-4 gy-4 gx-lg-5 align-items-center">
+                        <Col lg={7}>
+                            <h1 className="display-4 fw-bold mb-3 text-uppercase">
+                                <span className="text-danger">ABOUT</span> ESTOP DRIVING SCHOOL
+                            </h1>
+                            <p className="lead text-muted mb-0" style={{maxWidth: '750px'}}>
+                                eStop Driving School proudly provides expert behind-the-wheel lessons to the following North Bay locations:
+                                Novato, Tiburon, Petaluma, San Rafael, Corte Madera, Sausalito, Sebastopol, Mill Valley, San Anselmo, Greenbrae, and Kentfield. If your
+                                location is not listed, please reach out to
+                                Teshome (Tony) directly via text or phone call.
+                            </p>
+                        </Col>
+                        <Col lg={5}>
+                            <img
+                                src={tonyPortrait}
+                                alt="Teshome (Tony) Kebere, founder and lead instructor of eStop Driving School"
+                                className="img-fluid w-100 rounded-5 shadow-lg"
+                                style={{objectFit: 'cover'}}
+                            />
+                        </Col>
+                    </Row>
                 </Container>
             </div>
             <div className="bg-white text-dark">
