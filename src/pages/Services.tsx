@@ -13,8 +13,8 @@ const Services: React.FC = () => {
         <div className="bg-white text-dark">
             <div className="bg-light">
                 <Container className="py-5">
-                    <h1 className="display-3 fw-bold mb-3">
-                        OUR <span className="text-danger">SERVICES.</span>
+                    <h1 className="display-4 fw-bold text-uppercase mb-3 page-headline">
+                        OUR SERVICES <span className="text-danger">ESTOP DRIVING SCHOOL</span>
                     </h1>
                     <p className="lead text-muted mb-4" style={{maxWidth: '700px'}}>
                         Whether you&rsquo;re a first-time driver or looking to refresh your skills,

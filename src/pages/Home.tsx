@@ -18,7 +18,7 @@ const Home: React.FC = () => {
       <div
         className="text-white text-center d-flex align-items-center justify-content-center"
         style={{
-          backgroundImage: `linear-gradient(rgba(5, 10, 44, 0.3), rgba(5, 10, 44, 0.3)), url("${heroDriver}")`,
+          backgroundImage: `linear-gradient(rgba(5, 10, 44, 0.15), rgba(5, 10, 44, 0.15)), url("${heroDriver}")`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           minHeight: '60vh',
@@ -245,8 +245,7 @@ const Home: React.FC = () => {
                   </ul>
                   <Link
                     to="/schedule"
-                    className="fw-bold px-4 py-3 text-uppercase size-lg rounded-pill shadow danger-button btn btn-danger border-0 w-100"
-                    style={{backgroundColor: '#dc3445'}}>
+                    className="fw-bold px-4 py-3 text-uppercase size-lg rounded-pill shadow text-dark btn btn-warning border-0 w-100">
                     BOOK
                     TEENAGERS
                   </Link>
