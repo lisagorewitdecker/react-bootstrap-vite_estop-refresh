@@ -110,7 +110,7 @@ const Home: React.FC = () => {
                 className="text-danger">SIMPLE RATES</span>{' '}
               <span
                 style={{
-                  fontFamily: 'Overpass',
+                  fontFamily: '"Overpass", sans-serif',
                   color: '#222d3b'
                 }}>
                                 E-STOP DRIVING SCHOOL

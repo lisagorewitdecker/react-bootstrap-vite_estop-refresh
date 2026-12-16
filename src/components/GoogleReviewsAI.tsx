@@ -118,7 +118,7 @@ const styles: Record<string, React.CSSProperties> = {
 		maxWidth: '100%',
 		margin: '48px auto',
 		padding: '0 20px',
-		fontFamily: 'system-ui, -apple-system, sans-serif',
+		fontFamily: '"Overpass", sans-serif',
 	},
 	header: {
 		display: 'flex',
