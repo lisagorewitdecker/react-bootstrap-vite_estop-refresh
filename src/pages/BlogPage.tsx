@@ -24,7 +24,7 @@ const BlogPage: React.FC = () => {
                         <Col lg={10}>
                             <header>
                                 <h1 className="display-4 fw-bold text-uppercase mb-3 text-start page-headline">
-                                    <span className="text-danger">eStop Driving School</span> <span>Blog</span>
+                                    <span>BLOG</span> <span className="text-danger">ESTOP DRIVING SCHOOL</span>
                                 </h1>
                                 <p className="text-muted lead mb-0">
                                     Tips, guides, and resources for behind-the-wheel success
