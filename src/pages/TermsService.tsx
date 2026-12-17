@@ -6,13 +6,13 @@ export const TermsService: FC = () => {
             {/* --- Full-Width Header Banner --- */}
             <div className="bg-light text-dark py-5 mb-5 w-100 border-bottom">
                 <div className="container">
-                    <div className="row justify-content-center text-center">
-                        <div className="col-lg-10">
+                    <div className="row text-start">
+                        <div className="col-12">
                             <header>
-                                <h1 className="display-4 fw-bold mb-3">
+                                <h1 className="display-4 fw-bold mb-3 text-start page-title">
                                     TERMS OF <span className="text-danger">SERVICE</span>
                                 </h1>
-                                <p className="text-muted small mb-0">Effective Date: May 2026</p>
+                                <p className="text-muted small headline-lead">Effective Date: May 2026</p>
                             </header>
                         </div>
                     </div>

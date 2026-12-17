@@ -20,13 +20,13 @@ const BlogPage: React.FC = () => {
         <div className="min-vh-100 bg-white">
             <div className="bg-light text-dark py-5 mb-5 w-100 border-bottom">
                 <Container>
-                    <Row className="justify-content-center text-center">
-                        <Col lg={10}>
+                    <Row className="text-start">
+                        <Col xs={12}>
                             <header>
-                                <h1 className="display-4 fw-bold text-uppercase mb-3 text-start page-headline">
+                                <h1 className="display-4 fw-bold text-uppercase mb-3 text-start page-headline page-title">
                                     <span>BLOG</span> <span className="text-danger">ESTOP DRIVING SCHOOL</span>
                                 </h1>
-                                <p className="text-muted lead mb-0">
+                                <p className="text-muted lead headline-lead">
                                     Tips, guides, and resources for behind-the-wheel success
                                 </p>
                             </header>

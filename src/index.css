@@ -682,8 +682,9 @@ footer a {
     }
 }
 
-.about-intro-text {
+.headline-lead {
     margin: 0 1rem 0 1rem !important;
+    text-align: left !important;
 }
 
 h1.display-4.fw-bold.page-headline {
@@ -694,4 +695,9 @@ h1.display-4.fw-bold.page-headline {
 
 h1.page-headline span.text-danger {
     margin-right: 0 !important;
+}
+
+h1.display-4.fw-bold.page-title,
+h1.display-3.fw-bold.page-title {
+    margin: 0 1rem 0 1rem !important;
 }

@@ -7,10 +7,10 @@ const NotFound: FC = () => {
         <div className="bg-white">
             <div className="bg-light">
                 <div className="container py-5">
-                    <h1 className="display-4 fw-bold mb-3">
+                    <h1 className="display-4 fw-bold mb-3 text-start page-title">
                         <span className="text-danger text-uppercase">404</span> PAGE NOT FOUND
                     </h1>
-                    <p className="lead text-muted mb-0" style={{ maxWidth: '750px' }}>
+                    <p className="lead text-muted headline-lead" style={{ maxWidth: '750px' }}>
                         The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.
                     </p>
                 </div>

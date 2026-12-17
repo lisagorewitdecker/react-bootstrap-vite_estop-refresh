@@ -75,10 +75,10 @@ const Contact: FC = () => {
         <div className="bg-white">
             <div className="bg-light">
                 <div className="container py-5">
-                    <h1 className="display-3 fw-bold mb-3">
+                    <h1 className="display-3 fw-bold mb-3 text-start page-title">
                        <span className="text-danger">
                         CONTACT US</span> ESTOP DRIVING SCHOOL.</h1>
-                    <p className="lead text-muted max-w-2xl">
+                    <p className="lead text-muted max-w-2xl headline-lead">
                         Ask about driving lessons, pickup locations, or booking. Call Tony directly or send a request below.
                     </p>
                 </div>
