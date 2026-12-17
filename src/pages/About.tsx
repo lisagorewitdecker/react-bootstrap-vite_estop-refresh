@@ -9,10 +9,10 @@ const About: React.FC = () => {
         <>
             <div className="bg-light text-dark text-start">
                 <Container className="py-5">
-                    <h1 className="display-4 fw-bold text-uppercase mb-3 page-headline">
+                    <h1 className="display-4 fw-bold text-uppercase mb-3 text-start page-headline page-title">
                         <span>ABOUT US</span> <span className="text-danger">ESTOP DRIVING SCHOOL</span>
                     </h1>
-                    <p className="lead text-muted about-intro-text" style={{maxWidth: '750px'}}>
+                    <p className="lead text-muted headline-lead" style={{maxWidth: '750px'}}>
                         eStop Driving School offers expert lessons in Novato, Tiburon, Petaluma, San Rafael, Corte Madera, Sausalito,
                         Sebastopol, Mill Valley, San Anselmo, Greenbrae, and Kentfield. Contact us for other locations.
                     </p>

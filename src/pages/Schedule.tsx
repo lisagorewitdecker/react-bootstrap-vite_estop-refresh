@@ -9,10 +9,10 @@ export const Schedule: React.FC = () => {
         <>
             <div className="bg-light text-dark">
                 <Container className="py-5">
-                    <h1 className="display-4 fw-bold mb-3 text-uppercase page-headline">
+                    <h1 className="display-4 fw-bold mb-3 text-uppercase text-start page-headline page-title">
                         <span>SCHEDULE LESSON/S</span> <span className="text-danger">ESTOP DRIVING SCHOOL</span>
                     </h1>
-                    <p className="lead text-muted mb-0" style={{ width: '700px', maxWidth:'100%'}}>
+                    <p className="lead text-muted headline-lead" style={{ width: '700px', maxWidth:'100%'}}>
                         Please take a moment to look at our Google Calendar appointment scheduler below.
                         You can conveniently book one or all of your driving lessons online today!
                     </p>

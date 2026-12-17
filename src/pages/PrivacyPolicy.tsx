@@ -7,11 +7,11 @@ const PrivacyPolicy: FC = () => {
             {/* --- Full-Width Header Block --- */}
             <div className="bg-light text-dark py-5 mb-5 w-100 border-bottom">
                 <div className="container">
-                    <div className="row justify-content-center">
-                        <div className="col-lg-10">
+                    <div className="row text-start">
+                        <div className="col-12">
                             <header>
-                                <h1 className="display-4 fw-bold mb-3 text-uppercase">Privacy Policy</h1>
-                                <p className="text-muted text-uppercase mb-0">Effective Date: {lastUpdated}</p>
+                                <h1 className="display-4 fw-bold mb-3 text-uppercase text-start page-title">Privacy Policy</h1>
+                                <p className="text-muted text-uppercase headline-lead">Effective Date: {lastUpdated}</p>
                             </header>
                         </div>
                     </div>

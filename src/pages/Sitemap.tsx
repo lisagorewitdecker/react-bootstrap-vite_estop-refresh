@@ -46,12 +46,11 @@ const Sitemap: FC = () => {
             <div
                 className="bg-light text-dark py-5 mb-5 w-100 border-bottom">
                 <Container>
-                    <Row
-                        className="justify-content-center text-center">
-                        <Col lg={10}>
+                    <Row className="text-start">
+                        <Col xs={12}>
                             <header>
-                                <h1 className="display-4 fw-bold text-uppercase mb-3">Sitemap</h1>
-                                <p className="text-muted lead mb-0">Find
+                                <h1 className="display-4 fw-bold text-uppercase mb-3 text-start page-title">Sitemap</h1>
+                                <p className="text-muted lead headline-lead">Find
                                     everything you
                                     need at eStop
                                     Driving
