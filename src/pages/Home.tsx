@@ -49,6 +49,12 @@ const Home: React.FC = () => {
       {/* --- WELCOME TEXT SECTION --- */}
       <Container
         className="py-5">
+        <DayCounter
+          startDateIso="1983-01-01"
+          label="eStop Driving School Has Been Helping Teenagers, Adults, and Senior Drivers Feel More Confident Since 1983."
+          hoursBaseline={0}
+          hoursBaselineDateIso="1983-01-01"
+        />
         <div
           className="py-4 text-dark text-center">
           <p className="lead fw-semibold mx-md-5 mb-4">
@@ -82,13 +88,6 @@ const Home: React.FC = () => {
             className="img-fluid mt-3 home-award-badge"
         />
         </div>
-      <DayCounter
-        startDateIso="1976-11-12"
-        label="Since 1976, helping drivers feel confident"
-        hoursBaseline={109800}
-        hoursBaselineDateIso="2026-12-20"
-      />
-
       </Container>
 
       <hr
