@@ -1,0 +1,16 @@
+div.home-hero {
+    background-image: linear-gradient(rgba(5, 10, 44, 0.15), rgba(5, 10, 44, 0.15)), url('../assets/hero-driver.webp');
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh;
+    padding: 4rem 1rem;
+}
+
+img.home-award-badge {
+    max-width: 150px;
+}
+
+span.rates-brand-text {
+    font-family: "Overpass", sans-serif;
+    color: #222d3b;
+}

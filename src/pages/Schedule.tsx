@@ -3,6 +3,7 @@ import React from 'react';
 import {Container} from 'react-bootstrap';
 import {Link} from 'react-router-dom';
 import {ScheduleIframe} from '../components/ScheduleIframe';
+import './Schedule.css';
 
 export const Schedule: React.FC = () => {
     return (
@@ -12,7 +13,7 @@ export const Schedule: React.FC = () => {
                     <h1 className="display-4 fw-bold mb-3 text-uppercase text-start page-headline page-title">
                         <span>SCHEDULE LESSON/S</span> <span className="text-danger">ESTOP DRIVING SCHOOL</span>
                     </h1>
-                    <p className="lead text-muted headline-lead" style={{ width: '700px', maxWidth:'100%'}}>
+                    <p className="lead text-muted headline-lead schedule-intro">
                         Please take a moment to look at our Google Calendar appointment scheduler below.
                         You can conveniently book one or all of your driving lessons online today!
                     </p>
@@ -40,8 +41,7 @@ export const Schedule: React.FC = () => {
                                     If you need alternative accommodations or have custom request needs, feel free to reach out.
                                 </p>
                                 <Link to="/contact"
-                                      className="px-5 py-3 rounded-pill fw-bold text-uppercase border-0 shadow text-white btn btn-danger"
-                                      style={{backgroundColor: '#222d3b'}}>
+                                      className="px-5 py-3 rounded-pill fw-bold text-uppercase border-0 shadow text-white btn btn-navy">
                                     Contact Support
                                 </Link>
                             </div>

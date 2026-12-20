@@ -1,4 +1,5 @@
 import React, { useState, FormEvent } from 'react';
+import './ContactForm.css';
 
 type FormStatus = 'idle' | 'submitting' | 'success' | 'error';
 
@@ -68,7 +69,7 @@ export default function ContactForm() {
       <input type="hidden" name="subject" value="New Website Contact Form Submission" />
       
       {/* Optional: Honeypot field to block spam bots */}
-      <input type="checkbox" name="botcheck" style={{ display: 'none' }} />
+      <input type="checkbox" name="botcheck" className="contact-honeypot" />
 
       <div>
         <label htmlFor="name">Full Name *</label>
@@ -117,12 +118,12 @@ export default function ContactForm() {
         {status === 'submitting' ? 'Sending...' : 'Send Request'}
       </button>
 
-      <p role="status" style={{ color: 'green' }}>
+      <p role="status" className="form-status-success">
         {status === 'success' ? 'Request sent! We will get back to you soon.' : ''}
       </p>
 
       {status === 'error' && (
-        <p role="alert" style={{ color: 'red' }}>{errorMessage}</p>
+        <p role="alert" className="form-status-error">{errorMessage}</p>
       )}
     </form>
   );
