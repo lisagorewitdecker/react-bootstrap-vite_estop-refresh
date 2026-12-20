@@ -53,7 +53,7 @@ const CookieBanner: FC = () => {
                         <button
                             type="button"
                             onClick={handleAccept}
-                            className="btn btn-danger px-4 py-2 fw-bold text-uppercase rounded-pill transition-all cookie-accept-btn">
+                            className="btn btn-danger px-4 py-2 fw-bold text-uppercase rounded-pill cookie-accept-btn">
                             ACCEPT
                         </button>
                     </div>
