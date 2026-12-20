@@ -82,7 +82,12 @@ const Home: React.FC = () => {
             className="img-fluid mt-3 home-award-badge"
         />
         </div>
-      <DayCounter startDateIso="1976-11-12" label="Since 1976, helping drivers feel confident" />
+      <DayCounter
+        startDateIso="1976-11-12"
+        label="Since 1976, helping drivers feel confident"
+        hoursBaseline={109800}
+        hoursBaselineDateIso="2026-12-20"
+      />
 
       </Container>
 
