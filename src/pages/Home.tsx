@@ -82,11 +82,18 @@ const Home: React.FC = () => {
           <p className="lead fw-semibold mx-md-5 fst-italic">
             — Tony or T.K. (Teshome Kebere): Licensed Instructor No. 2055001
           </p>
-          <img
-            src={bestAward2024}
-            alt="2024 Best Driving School award"
-            className="img-fluid mt-3 home-award-badge"
-        />
+          <a
+            href="https://qualitybusinessawards.com/2024/the-best-Driving-School-in-Novato/nile-driving-school/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="2024 Best Driving School award (opens in a new tab)"
+          >
+            <img
+              src={bestAward2024}
+              alt="2024 Best Driving School award"
+              className="img-fluid mt-3 home-award-badge"
+            />
+          </a>
         </div>
       </Container>
 
