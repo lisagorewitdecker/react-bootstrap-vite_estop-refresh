@@ -51,7 +51,7 @@ const Home: React.FC = () => {
         className="py-5">
         <DayCounter
           startDateIso="1983-01-01"
-          label="Since 1983, helping drivers feel confident"
+          label="eStop Driving School Has Been Helping Teenagers, Adults, and Senior Drivers Feel More Confident Since 1983."
           hoursBaseline={0}
           hoursBaselineDateIso="1983-01-01"
         />
