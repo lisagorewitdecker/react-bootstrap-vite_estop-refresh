@@ -1,4 +1,5 @@
 import React, {FC, useState} from 'react';
+import './CookieBanner.css';
 
 const CookieBanner: FC = () => {
     const [isVisible, setIsVisible] = useState<boolean>(() => {
@@ -52,8 +53,7 @@ const CookieBanner: FC = () => {
                         <button
                             type="button"
                             onClick={handleAccept}
-                            className="btn btn-danger px-4 py-2 fw-bold text-uppercase rounded-pill transition-all"
-                            style={{letterSpacing: '1px'}}>
+                            className="btn btn-danger px-4 py-2 fw-bold text-uppercase rounded-pill transition-all cookie-accept-btn">
                             ACCEPT
                         </button>
                     </div>

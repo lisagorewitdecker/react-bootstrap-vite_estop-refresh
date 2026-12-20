@@ -6,24 +6,16 @@ import {
 import {
   Link
 } from 'react-router-dom';
-import heroDriver
-  from '../assets/hero-driver.webp';
 import bestAward2024
   from '../assets/2024-best-award.webp';
+import './Home.css';
 
 const Home: React.FC = () => {
   return (
     <>
       {/* --- HERO SECTION --- */}
       <div
-        className="text-white text-center d-flex align-items-center justify-content-center"
-        style={{
-          backgroundImage: `linear-gradient(rgba(5, 10, 44, 0.15), rgba(5, 10, 44, 0.15)), url("${heroDriver}")`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          minHeight: '60vh',
-          padding: '4rem 1rem'
-        }}>
+        className="home-hero text-white text-center d-flex align-items-center justify-content-center">
         <Container>
           <h1
             className="display-4 fw-bold text-uppercase mb-3 tracking-wide">
@@ -47,8 +39,7 @@ const Home: React.FC = () => {
           </h2>
           <Link
             to="/schedule"
-            className="fw-bold px-5 py-3 text-uppercase size-lg rounded-pill shadow btn btn-danger border-0"
-            style={{backgroundColor: '#dc3445'}}>
+            className="fw-bold px-5 py-3 text-uppercase size-lg rounded-pill shadow btn btn-danger btn-brand-red border-0">
             BOOK NOW!
           </Link>
         </Container>
@@ -86,8 +77,7 @@ const Home: React.FC = () => {
           <img
             src={bestAward2024}
             alt="2024 Best Driving School award"
-            className="img-fluid mt-3"
-            style={{maxWidth: '150px'}}
+            className="img-fluid mt-3 home-award-badge"
           />
         </div>
       </Container>
@@ -109,10 +99,7 @@ const Home: React.FC = () => {
               <span
                 className="text-danger">SIMPLE RATES</span>{' '}
               <span
-                style={{
-                  fontFamily: '"Overpass", sans-serif',
-                  color: '#222d3b'
-                }}>
+                className="rates-brand-text">
                                 E-STOP DRIVING SCHOOL
                             </span>
             </h2>
@@ -181,8 +168,7 @@ const Home: React.FC = () => {
                   </ul>
                   <Link
                     to="/schedule"
-                    className="fw-bold px-4 py-3 text-uppercase size-lg rounded-pill shadow danger-button btn btn-danger border-0 w-100"
-                    style={{backgroundColor: '#dc3445'}}>
+                    className="fw-bold px-4 py-3 text-uppercase size-lg rounded-pill shadow danger-button btn btn-danger btn-brand-red border-0 w-100">
                     BOOK
                     ADULTS
                   </Link>
@@ -300,8 +286,7 @@ const Home: React.FC = () => {
                   </ul>
                   <Link
                     to="/schedule"
-                    className="fw-bold px-4 py-3 text-uppercase size-lg rounded-pill shadow danger-button btn btn-danger border-0 w-100"
-                    style={{backgroundColor: '#dc3445'}}>
+                    className="fw-bold px-4 py-3 text-uppercase size-lg rounded-pill shadow danger-button btn btn-danger btn-brand-red border-0 w-100">
                     BOOK
                     SENIORS
                   </Link>

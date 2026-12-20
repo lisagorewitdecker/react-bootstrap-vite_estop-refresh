@@ -1,0 +1,21 @@
+p.services-intro {
+    max-width: 700px;
+}
+
+i.services-feature-icon {
+    font-size: 1.75rem;
+}
+
+img.services-lesson-img {
+    object-fit: cover;
+    max-height: 450px;
+}
+
+span.rates-brand-text {
+    font-family: "Overpass", sans-serif;
+    color: #222d3b;
+}
+
+p.services-questions-text {
+    max-width: 500px;
+}

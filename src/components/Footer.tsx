@@ -1,6 +1,7 @@
 import React from 'react';
 import {Col, Container, Row} from 'react-bootstrap';
 import {Link} from 'react-router-dom';
+import './Footer.css';
 
 const currentYear = new Date().getFullYear();
 
@@ -22,7 +23,7 @@ const Footer = () => {
                         </p>
                     </Col>
                     <Col lg={2}>
-                        <h2 className="h6 fw-bold mb-3 text-white" style={{fontSize: '1.1em'}}>QUICK LINKS</h2>
+                        <h2 className="h6 fw-bold mb-3 text-white footer-heading">QUICK LINKS</h2>
                         <ul className="list-unstyled d-flex flex-column gap-2">
                             <li>
                                 <Link to="/privacy-policy" className="text-white text-decoration-none">
@@ -42,7 +43,7 @@ const Footer = () => {
                         </ul>
                     </Col>
                     <Col lg={4}>
-                        <h2 className="h6 fw-bold mb-3 text-white" style={{fontSize: '1.1em'}}>CONTACT US</h2>
+                        <h2 className="h6 fw-bold mb-3 text-white footer-heading">CONTACT US</h2>
                         <ul className="list-unstyled text-white d-flex flex-column gap-2">
                             <li><i className="bi bi-geo-alt me-2 text-white"></i>SUITE N, 7075 REDWOOD BLVD.</li>
                             <li>NOVATO, CA 94945</li>
@@ -58,7 +59,7 @@ const Footer = () => {
                         </ul>
                     </Col>
                     <Col lg={2}>
-                        <h2 className="h6 fw-bold mb-3 text-white" style={{fontSize: '1.1em'}}>HOURS</h2>
+                        <h2 className="h6 fw-bold mb-3 text-white footer-heading">HOURS</h2>
                         <ul className="list-unstyled text-white d-flex flex-column gap-1">
                             <li>MONDAY — SATURDAY:</li>
                             <li>8:00 AM — 7:00 PM</li>

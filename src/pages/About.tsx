@@ -3,6 +3,7 @@ import {Col, Container, Row} from 'react-bootstrap';
 import {Link} from 'react-router-dom';
 import tonyInCar from '../assets/tony-in-car.webp';
 import GoogleReviewsAI from '../components/GoogleReviewsAI.tsx';
+import './About.css';
 
 const About: React.FC = () => {
     return (
@@ -12,7 +13,7 @@ const About: React.FC = () => {
                     <h1 className="display-4 fw-bold text-uppercase mb-3 text-start page-headline page-title">
                         <span>ABOUT US</span> <span className="text-danger">ESTOP DRIVING SCHOOL</span>
                     </h1>
-                    <p className="lead text-muted headline-lead" style={{maxWidth: '750px'}}>
+                    <p className="lead text-muted headline-lead about-intro">
                         eStop Driving School offers expert lessons in Novato, Tiburon, Petaluma, San Rafael, Corte Madera, Sausalito,
                         Sebastopol, Mill Valley, San Anselmo, Greenbrae, and Kentfield. Contact us for other locations.
                     </p>
@@ -37,7 +38,7 @@ const About: React.FC = () => {
                                     customized routines built for <strong>Teenagers</strong>, <strong>Adults</strong>, and <strong>Seniors</strong>.
                                 </p>
                             </div>
-                            <div className="p-4 rounded-4 shadow-sm text-white mb-4 mb-lg-0" style={{backgroundColor: '#222d3b'}}>
+                            <div className="p-4 rounded-4 shadow-sm text-white mb-4 mb-lg-0 about-promise">
                                 <h3 className="h6 text-warning fw-bold text-uppercase tracking-widest mb-2 small">
                                     OUR PROMISE
                                 </h3>
@@ -54,8 +55,7 @@ const About: React.FC = () => {
                                 <img
                                     src={tonyInCar}
                                     alt="Tony inside the premium eStop Training Vehicle"
-                                    className="img-fluid w-100"
-                                    style={{display: 'block', maxHeight: '400px', objectFit: 'cover'}}
+                                    className="img-fluid w-100 about-car-img"
                                 />
                             </div>
                             <div className="p-4 bg-light rounded-4 shadow-sm border">

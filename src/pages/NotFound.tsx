@@ -1,6 +1,7 @@
 import React, {FC} from 'react';
 import {Link} from 'react-router-dom';
 import {Container} from 'react-bootstrap';
+import './NotFound.css';
 
 const NotFound: FC = () => {
     return (
@@ -10,7 +11,7 @@ const NotFound: FC = () => {
                     <h1 className="display-4 fw-bold mb-3 text-start page-title">
                         <span className="text-danger text-uppercase">404</span> PAGE NOT FOUND
                     </h1>
-                    <p className="lead text-muted headline-lead" style={{ maxWidth: '750px' }}>
+                    <p className="lead text-muted headline-lead notfound-intro">
                         The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.
                     </p>
                 </div>
@@ -18,10 +19,10 @@ const NotFound: FC = () => {
             <Container className="py-5 my-5 text-center">
                 <div className="py-4">
                     <div className="mb-4">
-                        <i className="bi bi-exclamation-triangle text-danger" style={{ fontSize: '5rem' }}></i>
+                        <i className="bi bi-exclamation-triangle text-danger notfound-icon"></i>
                     </div>
                     <h2 className="fw-bold mb-3 text-uppercase">Oops! You&rsquo;ve drifted off course.</h2>
-                    <p className="text-muted mb-5 mx-auto" style={{ maxWidth: '600px' }}>
+                    <p className="text-muted mb-5 mx-auto notfound-text">
                         Don&apos;t worry, even the best drivers make a wrong turn sometimes. Let&apos;s get you back on the right road!
                     </p>
                     <div className="d-flex flex-wrap justify-content-center gap-3">
