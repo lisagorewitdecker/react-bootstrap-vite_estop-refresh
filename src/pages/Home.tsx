@@ -9,6 +9,8 @@ import {
 import bestAward2024
   from '../assets/2024-best-award.webp';
 import './Home.css';
+import DayCounter
+ from '../components/DayCounterCTAtest';
 
 const Home: React.FC = () => {
   return (
@@ -78,8 +80,10 @@ const Home: React.FC = () => {
             src={bestAward2024}
             alt="2024 Best Driving School award"
             className="img-fluid mt-3 home-award-badge"
-          />
+        />
         </div>
+      <DayCounter startDateIso="1976-11-12" label="Since 1976, helping drivers feel confident" />
+
       </Container>
 
       <hr

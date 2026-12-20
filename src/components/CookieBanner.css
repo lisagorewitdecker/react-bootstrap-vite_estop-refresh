@@ -1,3 +1,4 @@
 button.cookie-accept-btn {
     letter-spacing: 1px;
+    transition: var(--button-transition);
 }

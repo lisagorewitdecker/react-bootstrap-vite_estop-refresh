@@ -67,7 +67,7 @@ section.reviews-section a.reviews-cta {
     border-radius: 6px;
     font-weight: 600;
     font-size: 14px;
-    transition: background 0.2s;
+    transition: var(--button-transition);
     cursor: pointer;
 }
 

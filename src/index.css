@@ -4,6 +4,16 @@
     --bs-body-font-family: "Overpass", sans-serif;
     --bs-heading-font-family: "Overpass", sans-serif;
     --bs-btn-font-family: "Overpass", sans-serif;
+    --button-transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out, opacity .15s ease-in-out, transform .15s ease-in-out;
+}
+
+button,
+.btn,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"] {
+    transition: var(--button-transition);
 }
 
 body,
