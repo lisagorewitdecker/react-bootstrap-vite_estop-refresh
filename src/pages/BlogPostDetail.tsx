@@ -2,6 +2,7 @@ import React from 'react';
 import {Link, useParams} from 'react-router-dom';
 import {blogPosts} from '../data/blogData';
 import BlogPost from '../types/blog';
+import './BlogPostDetail.css';
 
 const BlogPostDetail: React.FC = () => {
     const {id} = useParams<{ id: string }>();
@@ -31,8 +32,7 @@ const BlogPostDetail: React.FC = () => {
     }
     return (
         <div
-            className="container py-5"
-            style={{maxWidth: '800px'}}
+            className="container py-5 blog-post-detail"
         >
             <Link
                 to="/blog"

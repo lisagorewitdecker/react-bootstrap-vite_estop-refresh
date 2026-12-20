@@ -1,0 +1,45 @@
+p.pricing-intro {
+    max-width: 600px;
+}
+
+div.card.pricing-card {
+    border-radius: 2.5rem;
+}
+
+div.card.pricing-card-featured {
+    border: none;
+}
+
+div.card.pricing-card-standard {
+    border: 1px solid #eee;
+}
+
+span.pricing-card-badge {
+    font-size: 0.65rem;
+}
+
+h6.pricing-card-category {
+    font-size: 0.8rem;
+    letter-spacing: 0.1rem;
+}
+
+h6.pricing-card-category-featured {
+    color: #abcfff;
+}
+
+h6.pricing-card-category-standard {
+    color: #6c757d;
+}
+
+ul.pricing-card-features {
+    font-size: 0.9rem;
+}
+
+svg.pricing-card-check-icon {
+    color: #facc15;
+    flex-shrink: 0;
+}
+
+button.btn.pricing-card-button {
+    font-size: 0.75rem;
+}

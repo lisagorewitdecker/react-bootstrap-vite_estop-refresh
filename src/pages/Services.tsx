@@ -7,6 +7,7 @@ import {
 } from 'react-bootstrap';
 import {Link} from 'react-router-dom';
 import drivingLesson from '../assets/driving-lesson.webp';
+import './Services.css';
 
 const Services: React.FC = () => {
     return (
@@ -16,7 +17,7 @@ const Services: React.FC = () => {
                     <h1 className="display-4 fw-bold text-uppercase mb-3 text-start page-headline page-title">
                         OUR SERVICES <span className="text-danger">ESTOP DRIVING SCHOOL</span>
                     </h1>
-                    <p className="lead text-muted headline-lead" style={{maxWidth: '700px'}}>
+                    <p className="lead text-muted headline-lead services-intro">
                         Whether you&rsquo;re a first-time driver or looking to refresh your skills,
                         we provide tailored instruction to ensure you&rsquo;re road-ready.
                     </p>
@@ -26,28 +27,28 @@ const Services: React.FC = () => {
                 <Row className="g-4 text-center">
                     <Col md={3}>
                         <div className="mb-3 text-danger text-uppercase">
-                            <i className="bi bi-shield-check" style={{fontSize: '1.75rem'}}></i>
+                            <i className="bi bi-shield-check services-feature-icon"></i>
                         </div>
                         <h2 className="h5 fw-bold text-uppercase small tracking-widest mb-2">SAFETY FIRST</h2>
                         <p className="text-muted small px-2">Dual-Control Vehicles &amp; Certified Instructor.</p>
                     </Col>
                     <Col md={3}>
                         <div className="mb-3 text-danger text-uppercase">
-                            <i className="bi bi-geo-alt" style={{fontSize: '1.75rem'}}></i>
+                            <i className="bi bi-geo-alt services-feature-icon"></i>
                         </div>
                         <h2 className="h5 fw-bold text-uppercase small tracking-widest mb-2">FREE PICKUP</h2>
                         <p className="text-muted small px-2">We Start and End Your Lesson at Your Doorstep.</p>
                     </Col>
                     <Col md={3}>
                         <div className="mb-3 text-danger text-uppercase">
-                            <i className="bi bi-calendar-event" style={{fontSize: '1.75rem'}}></i>
+                            <i className="bi bi-calendar-event services-feature-icon"></i>
                         </div>
                         <h2 className="h5 fw-bold text-uppercase small tracking-widest mb-2">FLEXIBLE SCHEDULE</h2>
                         <p className="text-muted small px-2">7 Days a Week, Including Evenings.</p>
                     </Col>
                     <Col md={3}>
                         <div className="mb-3 text-danger text-uppercase">
-                            <i className="bi bi-award" style={{fontSize: '1.75rem'}}></i>
+                            <i className="bi bi-award services-feature-icon"></i>
                         </div>
                         <h2 className="h5 fw-bold text-uppercase small tracking-widest mb-2">LICENSED</h2>
                         <p className="text-muted small px-2">Fully bonded and state-certified school.</p>
@@ -79,10 +80,9 @@ const Services: React.FC = () => {
                     </Col>
                     <Col lg={6}>
                         <img
-                            className="img-fluid rounded-5 shadow-lg w-100"
                             alt="Driving lesson behind the wheel training"
                             src={drivingLesson}
-                            style={{objectFit: 'cover', maxHeight: '450px'}}
+                            className="img-fluid rounded-5 shadow-lg w-100 services-lesson-img"
                         />
                     </Col>
                 </Row>
@@ -91,7 +91,7 @@ const Services: React.FC = () => {
                     <div className="text-center mb-5">
                         <h2 className="display-4 fw-bold mb-3">
                             <span className="text-danger">SIMPLE RATES</span>{' '}
-                            <span style={{fontFamily: "'Overpass', sans-serif", color: '#222d3b'}}>
+                            <span className="rates-brand-text">
                                 AT ESTOP DRIVING SCHOOL
                             </span>
                         </h2>
@@ -121,8 +121,7 @@ const Services: React.FC = () => {
                                     </ul>
 
                                     <Link to="/schedule"
-                                          className="rounded-pill py-3 fw-bold text-uppercase mt-auto border-0 shadow-sm text-white btn btn-danger"
-                                          style={{backgroundColor: '#dc3445'}}>
+                                          className="rounded-pill py-3 fw-bold text-uppercase mt-auto border-0 shadow-sm text-white btn btn-danger btn-brand-red">
                                         BOOK ADULTS
                                     </Link>
                                 </Card.Body>
@@ -182,8 +181,7 @@ const Services: React.FC = () => {
                                     </ul>
                                     <Link
                                         to="/schedule"
-                                        className="rounded-pill py-3 fw-bold text-uppercase text-white mt-auto shadow-sm btn btn-danger"
-                                        style={{backgroundColor: '#dc3445'}}>
+                                        className="rounded-pill py-3 fw-bold text-uppercase text-white mt-auto shadow-sm btn btn-danger btn-brand-red">
                                         BOOK SENIORS
                                     </Link>
                                 </Card.Body>
@@ -195,13 +193,12 @@ const Services: React.FC = () => {
             <div className="bg-light py-5 mt-4">
                 <Container className="text-center py-3">
                     <h2 className="h3 fw-bold mb-3">Still Have Questions?</h2>
-                    <p className="text-muted mb-4 mx-auto" style={{maxWidth: '500px'}}>
+                    <p className="text-muted mb-4 mx-auto services-questions-text">
                         Our team is always here to help you find the perfect behind-the-wheel instruction package for your specific needs.
                     </p>
                     <Link
                         to="/contact"
-                        className="px-5 py-3 rounded-pill fw-bold text-uppercase border-0 shadow text-white btn btn-danger"
-                        style={{backgroundColor: '#222d3b'}}
+                        className="px-5 py-3 rounded-pill fw-bold text-uppercase border-0 shadow text-white btn btn-navy"
                     >
                         Contact Support
                     </Link>

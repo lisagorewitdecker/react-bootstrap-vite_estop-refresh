@@ -1,0 +1,13 @@
+p.about-intro {
+    max-width: 750px;
+}
+
+div.about-promise {
+    background-color: #222d3b;
+}
+
+img.about-car-img {
+    display: block;
+    max-height: 400px;
+    object-fit: cover;
+}

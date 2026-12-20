@@ -3,6 +3,7 @@ import {Navbar, Nav, Container} from 'react-bootstrap';
 import {Link, NavLink} from 'react-router-dom';
 import facebookIcon from '../assets/facebook-icon.webp';
 import yelpIcon from '../assets/yelp-icon.webp';
+import './NavBar.css';
 
 const NavBar: FC = () => {
     const [expanded, setExpanded] = useState<boolean>(false);
@@ -93,8 +94,7 @@ const NavBar: FC = () => {
                         >
                             <Link
                                 to="/contact"
-                                className="btn btn-danger text-white fw-bold px-4 py-2 rounded-pill shadow-sm"
-                                style={{backgroundColor: '#dc3445', border: 'none'}}
+                                className="btn btn-danger btn-brand-red navbar-book-button text-white fw-bold px-4 py-2 rounded-pill shadow-sm"
                             >
                                 BOOK NOW
                             </Link>

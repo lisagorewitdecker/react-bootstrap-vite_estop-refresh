@@ -4,6 +4,7 @@ import React from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import Button from 'react-bootstrap/Button';
 import { useNavigate } from 'react-router-dom';
+import './PricingTable.css';
 
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
@@ -50,7 +51,7 @@ export const PricingTable: React.FC = () => {
                     <h1 className="display-4 fw-bold mb-4">
                         <span className="text-danger me-2">SIMPLE RATES</span> AT ESTOP DRIVING SCHOOL
                     </h1>
-                    <p className="lead text-muted mx-auto" style={{ maxWidth: '600px' }}>
+                    <p className="lead text-muted mx-auto pricing-intro">
                         Professional, Valet Driving Instruction Starting at Your Front Door.
                     </p>
                 </div>
@@ -58,22 +59,17 @@ export const PricingTable: React.FC = () => {
                     {plans.map((plan) => (
                         <div key={plan.category} className="col-12 col-md-4">
                             <div
-                                className={`card h-100 border-0 shadow-sm p-4 d-flex flex-column justify-content-between position-relative 
-                                ${ plan.isFeatured ? 'bg-dark text-white' : 'bg-light text-dark'}`}
-                                style={{
-                                    borderRadius: '2.5rem',
-                                    border: plan.isFeatured ? 'none' : '1px solid #eee' }}>
+                                className={`card h-100 shadow-sm p-4 d-flex flex-column justify-content-between position-relative pricing-card
+                                ${plan.isFeatured ? 'bg-dark text-white pricing-card-featured' : 'bg-light text-dark pricing-card-standard'}`}>
                                 <div>
                                     {plan.badge && (<div className="text-center mb-3">
-                                            <span className="badge rounded-pill bg-warning text-dark text-uppercase px-3 py-2" style={{ fontSize: '0.65rem' }}>
+                                            <span className="badge rounded-pill bg-warning text-dark text-uppercase px-3 py-2 pricing-card-badge">
                                                 {plan.badge}
                                             </span>
                                         </div>
                                     )}
                                     <div className="card-body text-center p-0">
-                                        <h6 className="text-uppercase fw-bold mb-4"
-                                            style={{ color: plan.isFeatured ? '#abcfff' : '#6c757d',
-                                            fontSize: '0.8rem', letterSpacing: '0.1rem' }}>
+                                        <h6 className={`text-uppercase fw-bold mb-4 pricing-card-category ${plan.isFeatured ? 'pricing-card-category-featured' : 'pricing-card-category-standard'}`}>
                                             {plan.category}
                                         </h6>
                                         <div className="mb-4">
@@ -86,10 +82,10 @@ export const PricingTable: React.FC = () => {
                                                 / per hour
                                             </small>
                                         </div>
-                                        <ul className="list-unstyled text-start mb-5" style={{ fontSize: '0.9rem' }}>
+                                        <ul className="list-unstyled text-start mb-5 pricing-card-features">
                                             {plan.features.map((feature) => (
                                                 <li key={feature} className="mb-3 d-flex align-items-center gap-2">
-                                                    <CheckCircle2 size={18} style={{ color: '#facc15', flexShrink: 0 }} />
+                                                    <CheckCircle2 size={18} className="pricing-card-check-icon" />
                                                     <span>{feature}</span>
                                                 </li>
                                             ))}
@@ -97,8 +93,7 @@ export const PricingTable: React.FC = () => {
                                     </div>
                                 </div>
                                 <Button variant={plan.isFeatured ? "warning" : "dark"}
-                                    className="w-100 fw-bold rounded-pill py-3 text-uppercase"
-                                    style={{ fontSize: '0.75rem' }}
+                                    className="w-100 fw-bold rounded-pill py-3 text-uppercase pricing-card-button"
                                     onClick={() => navigate(plan.path)}>
                                     Book {plan.category} Lesson
                                 </Button>

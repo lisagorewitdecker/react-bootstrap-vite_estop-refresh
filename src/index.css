@@ -701,3 +701,37 @@ h1.display-4.fw-bold.page-title,
 h1.display-3.fw-bold.page-title {
     margin: 0 1rem 0 1rem !important;
 }
+
+.btn.btn-brand-red {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #dc3445;
+    --bs-btn-border-color: #dc3445;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #dc3445;
+    --bs-btn-hover-border-color: #dc3445;
+    --bs-btn-focus-shadow-rgb: 220, 52, 69;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #dc3445;
+    --bs-btn-active-border-color: #dc3445;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: #dc3445;
+    --bs-btn-disabled-border-color: #dc3445;
+}
+
+.btn.btn-navy {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #222d3b;
+    --bs-btn-border-color: #222d3b;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #222d3b;
+    --bs-btn-hover-border-color: #222d3b;
+    --bs-btn-focus-shadow-rgb: 34, 45, 59;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #222d3b;
+    --bs-btn-active-border-color: #222d3b;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: #222d3b;
+    --bs-btn-disabled-border-color: #222d3b;
+}

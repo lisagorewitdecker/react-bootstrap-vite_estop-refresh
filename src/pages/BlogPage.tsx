@@ -7,6 +7,7 @@ import {
 } from 'react-bootstrap';
 import BlogPost from '../types/blog';
 import {blogPosts} from "../data/blogData";
+import './BlogPage.css';
 // import {blogPosts} from '../data/blogData';
 
 const BlogPage: React.FC = () => {
@@ -43,7 +44,7 @@ const BlogPage: React.FC = () => {
                                     <div className="col-md-6">
                                         <img
                                             src={featuredPost.image}
-                                            style={{ maxWidth: '600px', width: '100%', height: '400px', objectFit: 'cover' }}
+                                            className="blog-featured-img"
                                             alt={featuredPost.title}
                                         />
                                     </div>
@@ -82,7 +83,7 @@ const BlogPage: React.FC = () => {
                             {filteredPosts.map((post: BlogPost) => (
                                 <div key={post.id} className="col-md-6 col-lg-4">
                                     <div className="card h-100 shadow-sm border-0">
-                                        <img src={post.image} className="card-img-top" alt={post.title} style={{ height: '200px', objectFit: 'cover' }} />
+                                        <img src={post.image} className="card-img-top blog-card-img" alt={post.title} />
                                         <div className="card-body d-flex flex-column">
                                             <span className="badge bg-secondary align-self-start mb-2">{post.category}</span>
                                             <h3 className="h5 card-title fw-bold">{post.title}</h3>
