@@ -127,14 +127,11 @@ export const DayCounter: React.FC<DayCounterProps> = ({
   return (
     <div className="day-counter text-center my-4">
       {label && <h3>{label}</h3>}
-      <p className="mb-1" aria-hidden="true">
-        {animatedDays.toLocaleString('en-US')} days
-      </p>
       <p className="mb-0" aria-hidden="true">
-        {animatedHours.toLocaleString('en-US')} hours
+        {animatedDays.toLocaleString('en-US')} days and {animatedHours.toLocaleString('en-US')} hours
       </p>
       <span className="visually-hidden" aria-live="polite" aria-atomic="true">
-        {days.toLocaleString('en-US')} days, {hours.toLocaleString('en-US')} hours
+        {days.toLocaleString('en-US')} days and {hours.toLocaleString('en-US')} hours
       </span>
     </div>
   );
