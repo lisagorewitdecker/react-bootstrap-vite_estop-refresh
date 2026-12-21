@@ -36,8 +36,7 @@ const Home: React.FC = () => {
             TRAINING FOR
             TEENS,
             ADULTS, &
-            SENIORS —
-            SINCE 1983
+            SENIORS — FOR OVER 43 YEARS
           </h2>
           <Link
             to="/schedule"
