@@ -32,7 +32,7 @@ const Home: React.FC = () => {
           </h1>
           <h2
             className="h4 fw-light text-uppercase mb-4 opacity-90">
-            BEHIND-THE-WHEEL
+            PROVIDING BEHIND-THE-WHEEL
             TRAINING FOR
             TEENS,
             ADULTS, &
