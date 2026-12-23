@@ -7,5 +7,5 @@ p.form-status-success {
 }
 
 p.form-status-error {
-    color: red;
+    color: #dc3545;
 }

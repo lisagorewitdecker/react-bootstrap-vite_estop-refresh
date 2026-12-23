@@ -2,3 +2,14 @@ button.cookie-accept-btn {
     letter-spacing: 1px;
     transition: var(--button-transition);
 }
+
+:root aside.cookie-banner .text-danger,
+:root aside.cookie-banner .text-light,
+:root aside.cookie-banner a.cookie-policy-link.text-info {
+    color: #fff !important;
+}
+
+:root aside.cookie-banner a.cookie-policy-link.text-info {
+    text-decoration: underline !important;
+    text-underline-offset: 2px;
+}

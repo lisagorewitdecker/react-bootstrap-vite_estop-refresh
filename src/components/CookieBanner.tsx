@@ -20,7 +20,7 @@ const CookieBanner: FC = () => {
     if (!isVisible) return null;
     return (
         <aside aria-labelledby="cookie-policy-heading"
-             className="bg-dark text-white shadow-lg border-top border-secondary">
+             className="cookie-banner bg-dark text-white shadow-lg border-top border-secondary">
             <div className="container py-3">
                 <div
                     className="row align-items-center">
@@ -42,7 +42,7 @@ const CookieBanner: FC = () => {
                             and site
                             functionality.
                             <a href="/privacy-policy"
-                               className="text-decoration-none text-info fw-semibold ms-1">
+                               className="cookie-policy-link text-decoration-none text-info fw-semibold ms-1">
                                 View Our Privacy
                                 Policy
                             </a>
