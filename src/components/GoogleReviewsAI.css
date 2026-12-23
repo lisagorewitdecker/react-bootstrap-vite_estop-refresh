@@ -19,7 +19,7 @@ section.reviews-section .reviews-eyebrow {
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.08em;
-    color: #dc2626;
+    color: #dc3545;
     margin-bottom: 6px;
     text-transform: uppercase;
 }
@@ -60,7 +60,7 @@ section.reviews-section .reviews-count {
 }
 
 section.reviews-section a.reviews-cta {
-    background-color: #dc2626;
+    background-color: #dc3545;
     color: #fff;
     text-decoration: none;
     padding: 10px 20px;
