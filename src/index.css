@@ -73,7 +73,7 @@ a.text-decoration-none.text-info.fw-semibold.ms-1 {
 /*}*/
 
 div.bg-light {
-    background-color: #cfcfcf !important;
+    background-color: #e9ecef !important;
 }
 
 div.py-5 {
@@ -744,8 +744,4 @@ h1.display-3.fw-bold.page-title {
     --bs-btn-disabled-color: #fff;
     --bs-btn-disabled-bg: #222d3b;
     --bs-btn-disabled-border-color: #222d3b;
-}
-
-:root div.bg-light h1 span.text-danger {
-    color: #b02a37 !important;
 }
