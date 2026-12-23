@@ -4,6 +4,12 @@ button.cookie-accept-btn {
 }
 
 :root aside.cookie-banner .text-danger,
+:root aside.cookie-banner .text-light,
 :root aside.cookie-banner a.cookie-policy-link.text-info {
-    color: #ea868f !important;
+    color: #fff !important;
+}
+
+:root aside.cookie-banner a.cookie-policy-link.text-info {
+    text-decoration: underline !important;
+    text-underline-offset: 2px;
 }
