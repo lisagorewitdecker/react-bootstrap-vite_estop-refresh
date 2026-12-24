@@ -131,7 +131,7 @@ export const DayCounter: React.FC<DayCounterProps> = ({
         {animatedDays.toLocaleString('en-US')} Days or {animatedHours.toLocaleString('en-US')} Hours!
       </p>
       <span className="visually-hidden" aria-live="polite" aria-atomic="true">
-        {days.toLocaleString('en-US')} Days and {hours.toLocaleString('en-US')} Hours!
+        {days.toLocaleString('en-US')} Days or {hours.toLocaleString('en-US')} Hours!
       </span>
     </div>
   );
