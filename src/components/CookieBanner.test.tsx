@@ -1,9 +1,11 @@
 import {fireEvent, render, screen} from '@testing-library/react';
+import {MemoryRouter} from 'react-router-dom';
 import {beforeEach, describe, expect, it, vi} from 'vitest';
 
 import CookieBanner from './CookieBanner';
 
 const CONSENT_KEY = 'estop_cookie_consent';
+const renderCookieBanner = () => render(<MemoryRouter><CookieBanner/></MemoryRouter>);
 
 beforeEach(() => {
     localStorage.clear();
@@ -11,7 +13,7 @@ beforeEach(() => {
 
 describe('CookieBanner', () => {
     it('shows the banner and privacy link when consent is not stored', () => {
-        render(<CookieBanner/>);
+        renderCookieBanner();
 
         expect(screen.getByRole('complementary', {name: 'COOKIE POLICY'})).toBeInTheDocument();
         expect(screen.getByRole('link', {name: 'View Our Privacy Policy'})).toHaveAttribute('href', '/privacy-policy');
@@ -20,13 +22,13 @@ describe('CookieBanner', () => {
     it('does not render when consent is already stored', () => {
         localStorage.setItem(CONSENT_KEY, 'true');
 
-        render(<CookieBanner/>);
+        renderCookieBanner();
 
         expect(screen.queryByRole('complementary', {name: 'COOKIE POLICY'})).not.toBeInTheDocument();
     });
 
     it('stores consent and hides the banner when accepted', () => {
-        render(<CookieBanner/>);
+        renderCookieBanner();
 
         fireEvent.click(screen.getByRole('button', {name: 'ACCEPT'}));
 
@@ -39,7 +41,7 @@ describe('CookieBanner', () => {
             throw new Error('Storage unavailable');
         });
 
-        render(<CookieBanner/>);
+        renderCookieBanner();
 
         expect(screen.getByRole('complementary', {name: 'COOKIE POLICY'})).toBeInTheDocument();
     });
@@ -49,7 +51,7 @@ describe('CookieBanner', () => {
             throw new Error('Storage unavailable');
         });
 
-        render(<CookieBanner/>);
+        renderCookieBanner();
         fireEvent.click(screen.getByRole('button', {name: 'ACCEPT'}));
 
         expect(screen.queryByRole('complementary', {name: 'COOKIE POLICY'})).not.toBeInTheDocument();

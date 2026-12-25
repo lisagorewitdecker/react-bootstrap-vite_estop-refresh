@@ -20,9 +20,6 @@ import ScrollToTop from './components/ScrollToTop';
 import DMVCourses from './pages/DMVCourses';
 import RouteAccessibility from './components/RouteAccessibility';
 
-import 'bootstrap/dist/css/bootstrap.min.css';
-import 'bootstrap-icons/font/bootstrap-icons.css';
-
 const App: React.FC = () => {
     return (
         <>

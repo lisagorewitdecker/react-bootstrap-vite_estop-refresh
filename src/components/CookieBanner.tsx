@@ -1,4 +1,5 @@
 import React, {FC, useState} from 'react';
+import {Link} from 'react-router-dom';
 import './CookieBanner.css';
 
 const CookieBanner: FC = () => {
@@ -41,11 +42,11 @@ const CookieBanner: FC = () => {
                             cookies for analytics
                             and site
                             functionality.
-                            <a href="/privacy-policy"
-                               className="cookie-policy-link text-decoration-none text-info fw-semibold ms-1">
+                            <Link to="/privacy-policy"
+                                  className="cookie-policy-link text-decoration-none text-info fw-semibold ms-1">
                                 View Our Privacy
                                 Policy
-                            </a>
+                            </Link>
                         </p>
                     </div>
                     <div

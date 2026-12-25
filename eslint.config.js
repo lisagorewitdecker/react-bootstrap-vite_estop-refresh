@@ -27,5 +27,4 @@ export default defineConfig([
         },
         settings: { react: { version: "19.0" } },
     },
-    { files: ["**/*.js"], languageOptions: { sourceType: "commonjs" } },
 ]);
