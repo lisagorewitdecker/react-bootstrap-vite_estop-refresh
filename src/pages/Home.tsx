@@ -10,7 +10,7 @@ import bestAward2024
   from '../assets/2024-best-award.webp';
 import './Home.css';
 import DayCounter
- from '../components/DayCounterCTAtest';
+ from '../components/DayCounter';
 
 const Home: React.FC = () => {
   return (
