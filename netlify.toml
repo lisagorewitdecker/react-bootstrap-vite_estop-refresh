@@ -1,13 +1,6 @@
 [build]
-  command = "pnpm run build"
+  command = "pnpm run build && cp custom-headers/_headers dist/_headers"
   publish = "dist" 
 
-[[headers]]
-  for = "/*"
-  [headers.values]
-    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https:; frame-src https://calendar.google.com https://accounts.google.com; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
-    X-Frame-Options = "DENY"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
-    Strict-Transport-Security = "max-age=31536000"
+[context.deploy-preview]
+  command = "pnpm run build && cp custom-headers/_headers.deploy-preview dist/_headers"
