@@ -1,3 +1,6 @@
 [build]
-  command = "pnpm run build"
+  command = "pnpm run build && cp custom-headers/_headers dist/_headers"
   publish = "dist" 
+
+[context.deploy-preview]
+  command = "pnpm run build && cp custom-headers/_headers.deploy-preview dist/_headers"

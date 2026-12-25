@@ -13,6 +13,7 @@ const Contact: FC = () => {
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [submitError, setSubmitError] = useState('');
     const successRef = useRef<HTMLDivElement>(null);
+    const botFieldRef = useRef<HTMLInputElement>(null);
     const wasSent = useRef(false);
 
     useEffect(() => {
@@ -52,11 +53,18 @@ const Contact: FC = () => {
         setIsSubmitting(true);
         setSubmitError('');
         try {
+            if (botFieldRef.current?.value.trim()) {
+                setIsSent(true);
+                setFormData({fullName: '', phone: '', message: ''});
+                return;
+            }
+
             const response = await fetch('/', {
                 method: 'POST',
                 headers: {'Content-Type': 'application/x-www-form-urlencoded'},
                 body: new URLSearchParams({
                     'form-name': 'contact',
+                    'bot-field': botFieldRef.current?.value ?? '',
                     fullName: formData.fullName.trim(),
                     phone: formData.phone,
                     message: formData.message
@@ -128,9 +136,12 @@ const Contact: FC = () => {
                                     </button>
                                 </div>
                             ) : (
-                                <form name="contact" method="POST" data-netlify="true" noValidate onSubmit={handleSubmit}
+                                <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" noValidate onSubmit={handleSubmit}
                                       aria-busy={isSubmitting} className="p-4 border rounded shadow-sm bg-white">
                                     <input type="hidden" name="form-name" value="contact"/>
+                                    <div className="d-none" aria-hidden="true">
+                                        <input type="text" name="bot-field" tabIndex={-1} autoComplete="off" ref={botFieldRef}/>
+                                    </div>
                                     <p className="small">Full name and phone number are required.</p>
                                     {submitError && <p className="alert alert-danger" role="alert">{submitError}</p>}
                                     <div className="mb-3">
@@ -176,6 +187,7 @@ const Contact: FC = () => {
                                             className="form-control"
                                             id="message"
                                             name="message"
+                                            autoComplete="off"
                                             placeholder="Your Text Goes Here!"
                                             rows={4}
                                             value={formData.message}

@@ -16,7 +16,7 @@ import Footer from './components/Footer';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsService from './pages/TermsService';
 import Sitemap from './pages/Sitemap';
-import ScrollToTop from "react-scroll-to-top";
+import ScrollToTop from './components/ScrollToTop';
 import DMVCourses from './pages/DMVCourses';
 import RouteAccessibility from './components/RouteAccessibility';
 

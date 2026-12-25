@@ -5,7 +5,7 @@ import {Outlet} from 'react-router-dom';
 import NavBar from '../components/NavBar';
 import Footer from "../components/Footer";
 import CookieBanner from "../components/CookieBanner";
-import ScrollToTop from "react-scroll-to-top";
+import ScrollToTop from '../components/ScrollToTop';
 
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';

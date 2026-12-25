@@ -12,11 +12,12 @@
 </head>
      <body>
      <!-- Netlify detects this form at deploy time for the React contact form. -->
-     <form name="contact" method="POST" data-netlify="true" hidden>
+     <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
          <input type="hidden" name="form-name" value="contact" />
-         <input type="text" name="fullName" />
-         <input type="tel" name="phone" />
-         <textarea name="message"></textarea>
+         <input type="text" name="bot-field" autocomplete="off" />
+         <input type="text" name="fullName" autocomplete="name" />
+         <input type="tel" name="phone" autocomplete="tel" />
+         <textarea name="message" autocomplete="off"></textarea>
      </form>
      <div id="root"></div>
 <script type="module" src="/src/main.tsx" ></script>
