@@ -187,6 +187,7 @@ const Contact: FC = () => {
                                             className="form-control"
                                             id="message"
                                             name="message"
+                                            autoComplete="off"
                                             placeholder="Your Text Goes Here!"
                                             rows={4}
                                             value={formData.message}
