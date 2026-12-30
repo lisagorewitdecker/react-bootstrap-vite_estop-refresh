@@ -13,7 +13,7 @@ minimumReleaseAgeExclude:
   - vite@8.4.4
 
 overrides:
-  minimatch: '>=11.0.10'
+  minimatch: '>=11.0.25'
   parse5: ^8.1.1
   semver: ^7.8.6
   source-map-js: ^1.2.2
