@@ -144,3 +144,6 @@ vite.config.ts.timestamp-*
 
 # JetBrains IDE project settings
 .idea/
+
+# macOS Finder metadata
+.DS_Store
